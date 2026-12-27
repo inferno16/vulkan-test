@@ -1,0 +1,1 @@
+find `dirname $0` -maxdepth 1 -type f ! -name `basename $0` -exec glslc {} -o {}.spv \;

@@ -1,0 +1,26 @@
+# Build output
+/build/
+/out/
+
+# Binaries and object files
+*.exe
+*.dll
+*.a
+*.o
+*.obj
+*.pdb
+
+# Compiled shaders
+*.spv
+
+# CMake
+CMakeUserPresets.json
+compile_commands.json
+
+# VS Code
+.vscode/
+
+# Logs and OS files
+*.log
+Thumbs.db
+desktop.ini
